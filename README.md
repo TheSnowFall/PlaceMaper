@@ -140,3 +140,5 @@ loads from the internet is its font (Google Fonts). Offline, it uses a system fo
 
 **Where does the `.bat` save its page?**
 In `%LOCALAPPDATA%\PlaceMap\`. That page is a copy of the tool with your board inside it.
+
+Made by TheSnowFall with help from [Claude](https://claude.ai) by Anthropic.
